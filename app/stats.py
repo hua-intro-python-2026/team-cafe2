@@ -1,0 +1,3 @@
+def revenue(orders):
+    """Return the total revenue rounded to two decimal places."""
+    ...
